@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SpinShot</string>
+    <string name="gallery">Galeria</string>
+    <string name="back">Wstecz</string>
+    <string name="record">Nagrywaj</string>
+    <string name="stop">Stop</string>
+    <string name="saving">Zapisywanie…</string>
+    <string name="permission_needed">Aplikacja potrzebuje dostępu do aparatu.</string>
+    <string name="grant_permission">Zezwól na aparat</string>
+    <string name="open_settings">Otwórz ustawienia</string>
+    <string name="camera_error">Nie udało się uruchomić aparatu.</string>
+    <string name="save_error">Nie udało się zapisać nagrania. Sprawdź wolne miejsce.</string>
+    <string name="too_short">Za mało klatek. Obracaj telefon wokół obiektu.</string>
+    <string name="hint_rotation">Obejdź obiekt, trzymając go w kadrze</string>
+    <string name="hint_time">Tryb czasowy: klatki zbierane w stałych odstępach</string>
+    <string name="angle_frames">%1$d° / %2$d° · %3$d klatek</string>
+    <string name="frames_only">%1$d / %2$d klatek</string>
+    <string name="settings">Ustawienia</string>
+    <string name="settings_close">Ukryj ustawienia</string>
+    <string name="smooth">Płynnie</string>
+    <string name="sharp">Ostro</string>
+    <string name="profile_rotation">%1$d×%2$d · co %3$.1f° · maks. %4$d klatek</string>
+    <string name="profile_time">%1$d×%2$d · maks. %3$d klatek</string>
+    <string name="no_gyro">Brak żyroskopu (nagrywanie co czas)</string>
+    <string name="interval">Odstęp między klatkami (ms)</string>
+    <string name="sweep_limit">Zatrzymaj po obrocie o</string>
+    <string name="export">Zapisz film w galerii</string>
+    <string name="exporting">Tworzenie filmu…</string>
+    <string name="export_done">Zapisano film w Movies/SpinShot</string>
+    <string name="export_failed">Nie udało się zapisać filmu. Sprawdź wolne miejsce.</string>
+    <string name="export_denied">Bez dostępu do pamięci nie można zapisać filmu.</string>
+    <string name="empty_gallery">Brak nagrań</string>
+    <string name="delete">Usuń</string>
+    <string name="cancel">Anuluj</string>
+    <string name="delete_question">Usunąć to nagranie?</string>
+    <string name="reverse">Odwróć kierunek</string>
+    <string name="loading">Wczytywanie %1$d / %2$d</string>
+    <string name="load_error">Nie można odczytać tego nagrania.</string>
+    <string name="swipe_hint">Przesuń palcem w lewo lub w prawo</string>
+    <string name="capture_item">%1$s · %2$d kl.</string>
+</resources>
